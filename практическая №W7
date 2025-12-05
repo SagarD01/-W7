@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+
+int main() {
+
+	setlocale(0, "");
+
+	string a="0";
+
+
+	while (a != "12345") {
+
+		cout << "Введите пароль: ";
+		cin >> a;
+		cout << "Неправильный пароль" << endl;
+
+	}
+
+	cout << "Добро пожаловать!";
+	
+}
